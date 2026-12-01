@@ -1,6 +1,6 @@
 # 实现细节
 
-[返回首页](../README.md) · [目前已交付](../README.md#目前已交付) · [验收记录](delivery.md) · [产品图集](diagrams.md)
+[返回首页](../README.md) · [目前已交付](delivery.md#目前已交付) · [产品图集](diagrams.md)
 
 ![阅刻端侧阅读、业务存储与服务端架构](../assets/technical-route.png)
 
