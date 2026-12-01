@@ -1,6 +1,6 @@
 # 功能需求与进度
 
-[返回项目首页](../README.md) · [设计理念](design.md) · [界面截图](screenshots.md)
+[返回项目首页](../README.md) · [设计理念](design.md) · [界面截图](screenshots.md) · [产品案例](product-case.md) · [产品图集](diagrams.md)
 
 表内状态依据阅刻项目的实现记录和内测复盘整理。「已实现」表示已有对应功能，「内测验证」表示已有实现并仍需验证实际使用场景。
 

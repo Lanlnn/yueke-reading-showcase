@@ -1,6 +1,6 @@
 # 设计理念与取舍
 
-[返回项目首页](../README.md) · [功能需求与进度](requirements.md) · [界面截图](screenshots.md)
+[返回项目首页](../README.md) · [功能需求与进度](requirements.md) · [界面截图](screenshots.md) · [产品案例](product-case.md) · [产品图集](diagrams.md)
 
 ## 先让读者完成一次阅读，再谈知识管理
 
